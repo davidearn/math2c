@@ -40,4 +40,4 @@ Topics for future lectures are tentative. Slide files appear here when they are 
 | 32 | 26 November | Laplace transforms, Part 2 (continued) | [2cl_laplace_transforms_part2.pdf](2cl_laplace_transforms_part2.pdf) | 2026 Dec 1, 12:21pm |
 | 33 | 27 November | Practice Test 2 solutions | [2cl_test2_practice_solutions.pdf](2cl_test2_practice_solutions.pdf) | 2026 Nov 27, 1:34pm |
 | 34 | 1 December | Laplace transforms, Part 2 (continued) | [2cl_laplace_transforms_part2.pdf](2cl_laplace_transforms_part2.pdf) | 2026 Dec 1, 12:21pm |
-| 35 | 3 December | Qualitative theory in the phase plane | Not yet posted | - |
+| 35 | 3 December | Qualitative theory in the phase plane | [2cl_phase_plane_qualitative.pdf](2cl_phase_plane_qualitative.pdf) | 2026 Dec 2, 9:31pm |
