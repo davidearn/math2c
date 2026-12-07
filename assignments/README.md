@@ -20,6 +20,9 @@ numerical values and choice orders may differ from yours on Childsmath.
 PDFs contain questions only. The HTML versions of Assignments 1–4 have
 clickable answers.
 
+[Phase-plane practice](phase-plane-practice.html) is an ungraded practice set
+with answers and solutions. It is separate from Assignment 6.
+
 | Assignment | HTML | PDF | Tentative due date |
 |---:|:---|:---|:---|
 | 1 | [HTML](assignment1.html) | [PDF](assignment1.pdf) | Thursday, 24 September 2026 at 11:59 p.m. |
