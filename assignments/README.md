@@ -1,4 +1,4 @@
-<!-- Generated from the private course repository by scripts/build_site.py. Edit site/source/assignments.md, site/source/assignments.csv; do not edit this copy. -->
+<!-- Generated from the private course repository by scripts/build_site.py. Edit site/source/assignments.md, site/source/assignments.csv, site/source/assignment-resources.md; do not edit this copy. -->
 
 # Assignments
 
@@ -17,11 +17,8 @@ precedence if there is any discrepancy.
 
 The HTML and PDF links give one generated instance of each assignment;
 numerical values and choice orders may differ from yours on Childsmath.
-PDFs contain questions only. The HTML versions of Assignments 1–4 have
+PDFs contain questions only. The HTML versions of Assignments 1–5 have
 clickable answers.
-
-[Phase-plane practice](phase-plane-practice.html) is an ungraded practice set
-with answers and solutions. It is separate from Assignment 6.
 
 | Assignment | HTML | PDF | Tentative due date |
 |---:|:---|:---|:---|
@@ -30,4 +27,7 @@ with answers and solutions. It is separate from Assignment 6.
 | 3 | [HTML](assignment3.html) | [PDF](assignment3.pdf) | Monday, 26 October 2026 at 11:59 p.m. |
 | 4 | [HTML](assignment4.html) | [PDF](assignment4.pdf) | Thursday, 5 November 2026 at 11:59 p.m. |
 | 5 | [HTML](assignment5.html) | [PDF](assignment5.pdf) | Monday, 23 November 2026 at 11:59 p.m. |
-| 6 | — | — | Thursday, 10 December 2026 at 11:59 p.m. |
+| 6 | [HTML](assignment6.html) | [PDF](assignment6.pdf) | Thursday, 10 December 2026 at 11:59 p.m. |
+
+[Phase-plane practice](phase-plane-practice.html) provides extra practice
+with phase-plane problems to help you prepare for the final exam.
