@@ -2,6 +2,17 @@
 
 # Tests
 
+## Practice final examination
+
+- [Question booklet (PDF)](2cf_2026-practice-questions.pdf)
+- [Answer booklet (PDF)](2cf_2026-practice-answer-booklet.pdf)
+
+The practice final has the same two-booklet format as the final examination,
+with different questions. The Laplace transform formula sheet at the end of
+the question booklet will also be provided on the final examination.
+
+## In-term tests
+
 Math 2C03 is participating in McMaster's Flexible Testing pilot. Test 1 was
 an in-person, invigilated online Childsmath test. The scheduled Test 2 writing
 times and room are listed below. Choose an available session through Avenue's
