@@ -1,6 +1,6 @@
 <!-- Generated from the private course repository by scripts/build_site.py. Edit site/source/tests.md, site/source/tests.csv, site/source/test1_slots.csv, site/source/test2_slots.csv; do not edit this copy. -->
 
-# Tests
+# Tests and Final Exam
 
 ## Practice final examination
 
@@ -10,6 +10,12 @@
 The practice final has the same two-booklet format as the final examination,
 with different questions. The Laplace transform formula sheet at the end of
 the question booklet will also be provided on the final examination.
+
+## Final examination
+
+The MATH 2C03 final exam starts at **12:30 p.m. on Saturday, 19 December 2026**.
+Check **My Exam Schedule** in [Mosaic](https://mosaic.mcmaster.ca/) for your
+assigned writing location.
 
 ## In-term tests
 

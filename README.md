@@ -14,5 +14,5 @@ Mathematics 2C03 at McMaster University
 - [Lecture slides](lectures/)
 - [Past class polls](polls/)
 - [Assignments](assignments/)
-- [Tests](tests/)
+- [Tests and Final Exam](tests/)
 - For lecture and tutorial times and locations, please refer to [MOSAIC](https://mosaic.mcmaster.ca/).
