@@ -22,32 +22,25 @@ assigned writing location.
 
 ## In-term tests
 
-Math 2C03 is participating in McMaster's Flexible Testing pilot. Test 1 was
-an in-person, invigilated online Childsmath test. The scheduled Test 2 writing
-times and room are listed below. Choose an available session through Avenue's
-separate Flexible Testing Sign-up shell. If you have already signed up, check
-that your booking shows one of the dates and times below.
+Both in-term tests were in-person, invigilated Childsmath tests run through
+McMaster's Flexible Testing pilot. The scheduled sessions are listed below
+for reference.
 
-For tests delivered through Childsmath, bring a device that can connect to
-Childsmath. Any changes to the testing arrangements will be announced.
+McMaster's [Flexible Testing: Student Sign-Up & Testing
+Guide](Flexible_Testing_Student_Sign-Up_and_Testing_Guide.pdf) describes how
+the pilot worked.
 
-Read McMaster's [Flexible Testing: Student Sign-Up & Testing
-Guide](Flexible_Testing_Student_Sign-Up_and_Testing_Guide.pdf) for instructions
-on choosing or changing a testing time, preparing your device, checking in,
-submitting your test, and using approved accommodations.
+Unless the instructor announced otherwise, each test covered course material
+up to and including the class immediately before its testing period began.
 
-Unless the instructor announces otherwise, each test covers course material
-up to and including the class immediately before its testing period begins.
-
-Each test is designed as a one-hour assessment, with a two-hour writing block
-available to all students. Calculators are not permitted. Students may not
-bring a formula sheet. If a formula sheet or other resources are appropriate
-for a test, they will be provided with the test by the instructor.
+Each test was designed as a one-hour assessment, with a two-hour writing block
+available to all students. Calculators and student-supplied formula sheets
+were not permitted. The instructor provided any test resources that were needed.
 
 | Test | Testing period | Status | Format |
 |---:|:---|:---|:---|
 | 1 | Wednesday, 7 October to Saturday, 10 October 2026 | Completed | Flexible Testing pilot |
-| 2 | Monday, 30 November 2026 to Wednesday, 2 December 2026 | Sign up in Avenue | Flexible Testing pilot |
+| 2 | Monday, 30 November 2026 to Wednesday, 2 December 2026 | Completed | Flexible Testing pilot |
 
 ## Test 1 writing times
 
@@ -61,7 +54,7 @@ Test 1 took place in the following sessions.
 
 ## Test 2 writing times
 
-Choose one of these two-hour sessions in Avenue's separate Flexible Testing Sign-up shell. Any changes will be announced.
+Test 2 took place in the following sessions.
 
 | Date | Writing time | Room |
 |:---|:---|:---|

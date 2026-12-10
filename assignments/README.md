@@ -11,16 +11,15 @@ Each completed assignment is worth one percentage point, up to a maximum of
 your assignment mark is still 5%; if you miss one, you can still earn the full
 5% by completing the other five.
 
-The due dates below are tentative. They may be adjusted if the pace of the
-course changes. The precise opening and closing times shown in childsmath take
-precedence if there is any discrepancy.
+The table lists the posted due dates. Check Childsmath for the exact opening
+and closing times.
 
 The HTML and PDF links give one generated instance of each assignment;
 numerical values and choice orders may differ from yours on Childsmath.
 PDFs contain questions only. The HTML versions of Assignments 1–5 have
 clickable answers.
 
-| Assignment | HTML | PDF | Tentative due date |
+| Assignment | HTML | PDF | Due date |
 |---:|:---|:---|:---|
 | 1 | [HTML](assignment1.html) | [PDF](assignment1.pdf) | Thursday, 24 September 2026 at 11:59 p.m. |
 | 2 | [HTML](assignment2.html) | [PDF](assignment2.pdf) | Thursday, 8 October 2026 at 11:59 p.m. |

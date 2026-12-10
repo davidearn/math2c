@@ -2,7 +2,7 @@
 
 # Lecture slides
 
-Topics for future lectures are tentative. Slide files appear here when they are posted.
+Check the **Last update** column to see when each slide deck was most recently revised.
 
 | Lecture | Date | Topic | Slides | Last update |
 |---:|:---|:---|:---|:---|
@@ -43,3 +43,4 @@ Topics for future lectures are tentative. Slide files appear here when they are 
 | 35 | 3 December | Qualitative theory in the phase plane | [2cl_phase_plane_qualitative.pdf](2cl_phase_plane_qualitative.pdf) | 2026 Dec 9, 11:44pm |
 | 36 | 4 December | Qualitative theory in the phase plane (continued) | [2cl_phase_plane_qualitative.pdf](2cl_phase_plane_qualitative.pdf) | 2026 Dec 9, 11:44pm |
 | 37 | 8 December | Qualitative theory in the phase plane (continued) | [2cl_phase_plane_qualitative.pdf](2cl_phase_plane_qualitative.pdf) | 2026 Dec 9, 11:44pm |
+| 38 | 10 December | Qualitative theory in the phase plane (continued) | [2cl_phase_plane_qualitative.pdf](2cl_phase_plane_qualitative.pdf) | 2026 Dec 9, 11:44pm |

@@ -2,7 +2,7 @@
 
 # Past class polls
 
-These polls have already been used in class. Open a question, then reveal its answer or the class results when ready. To receive participation credit, respond to polls during class on Childsmath; this page is for review only.
+These polls have already been used in class. Open a question, then reveal its answer or the class results when ready. This page is for review only. Poll participation is recorded in Childsmath.
 
 <style>
 .poll-results { margin: 1rem 0; }
