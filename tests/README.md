@@ -6,6 +6,9 @@
 
 - [Question booklet (PDF)](2cf_2026-practice-questions.pdf)
 - [Answer booklet (PDF)](2cf_2026-practice-answer-booklet.pdf)
+- [Solutions (PDF)](2cf_2026-practice-solutions.pdf)
+
+Write the practice exam before reading the solutions.
 
 The practice final has the same two-booklet format as the final examination,
 with different questions. The Laplace transform formula sheet at the end of
